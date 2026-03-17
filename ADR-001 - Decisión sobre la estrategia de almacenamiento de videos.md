@@ -18,24 +18,24 @@ a) Volumen estimado de videos <br>
 Se proyecta almacenar aproximadamente 500 horas de contenido en video durante el primer año de operación de la plataforma.
 Considerando un bitrate promedio de vídeo educativo entre 3 y 5 Mbps, el volumen total de almacenamiento estimado puede situarse aproximadamente entre 700 GB y 1.2 TB de datos de vídeo.
 
-b) Tráfico esperado
+b) Tráfico esperado <br>
 Se estima que la plataforma podría alcanzar hasta 10.000 usuarios concurrentes en horas pico, especialmente durante periodos académicos intensivos o cuando se lancen nuevos cursos.
 Esto implica una demanda considerable de distribución de contenido multimedia y la necesidad de soportar picos de tráfico sin afectar la experiencia de usuario.
 
-c) Presupuesto
+c) Presupuesto <br>
 El proyecto cuenta con un presupuesto limitado para infraestructura inicial, por lo que es importante minimizar inversiones iniciales en hardware y priorizar modelos de pago escalables que permitan crecer según la demanda real.
 
-d) Requisitos de rendimiento
+d) Requisitos de rendimiento <br>
 La plataforma requiere baja latencia en la reproducción de video, alta disponibilidad del contenido y una buena experiencia de usuario incluso cuando haya miles de estudiantes conectados simultáneamente.
 También es importante que los videos puedan entregarse eficientemente a usuarios en distintas ubicaciones geográficas.
 
-e) Requisitos de seguridad
+e) Requisitos de seguridad <br>
 El contenido educativo es propiedad de los instructores y de la plataforma, por lo que se deben implementar medidas para protegerlo. Entre ellas se consideran:
   * Evitar descargas no autorizadas
   * Controlar el acceso a los videos
   * Proteger el contenido mediante mecanismos como URLs firmadas o control de acceso
 
-f) Conocimientos técnicos del equipo
+f) Conocimientos técnicos del equipo <br>
 El equipo de desarrollo posee experiencia moderada en la administración de servidores tradicionales, pero tiene menor experiencia trabajando con redes CDN y servicios cloud avanzados.
 Por lo tanto, la solución elegida debe ser relativamente sencilla de operar y mantener.
 
@@ -48,7 +48,7 @@ Por lo tanto, la solución elegida debe ser relativamente sencilla de operar y m
 
 ## Resultado de la decisión
 
-Opción escogida: GCS + CDN
+Opción escogida: GCS + CDN <br>
 Motivos:
 * Mayor escalabilidad
 * Mejor rendimiento y reducción de latencia
@@ -134,7 +134,3 @@ d) Riesgos
 * Altos costos de manteción de infraestructura física
 * Escalabilidad limitada
 * Costo agregado variable dependiente del volumen transferencia de datos
-
-## More Information
-
-{You might want to provide additional evidence/confidence for the decision outcome here and/or document the team agreement on the decision and/or define when/how this decision the decision should be realized and if/when it should be re-visited. Links to other decisions and resources might appear here as well.}
