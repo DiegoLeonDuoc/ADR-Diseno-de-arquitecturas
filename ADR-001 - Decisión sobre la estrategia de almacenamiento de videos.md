@@ -2,8 +2,8 @@
 Estado: "Aprobado"
 Fecha: 17/03/2026
 Decisores: Sebastián Barriga - Diego León - Diego Velásquez
-Consultados: Dios {list everyone whose opinions are sought (typically subject-matter experts); and with whom there is a two-way communication}
-Informados: Dios 2 {list everyone who is kept up-to-date on progress; and with whom there is a one-way communication}
+Consultados: Cliente
+Informados: Cliente
 ---
 
 # Decisión sobre la estrategia de almacenamiento de videos
