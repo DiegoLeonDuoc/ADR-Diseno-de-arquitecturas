@@ -14,7 +14,7 @@ La empresa EducaMás está desarrollando una plataforma de cursos online dirigid
 Uno de los desafíos arquitectónicos más importantes es definir cómo almacenar y distribuir los videos educativos de forma eficiente, segura y escalable.
 
 ## Factores relevantes
-a) Volumen estimado de videos
+a) Volumen estimado de videos <br>
 Se proyecta almacenar aproximadamente 500 horas de contenido en video durante el primer año de operación de la plataforma.
 Considerando un bitrate promedio de vídeo educativo entre 3 y 5 Mbps, el volumen total de almacenamiento estimado puede situarse aproximadamente entre 700 GB y 1.2 TB de datos de vídeo.
 
